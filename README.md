@@ -1,6 +1,6 @@
 ## Aleksandr Kovalko
 
-Backend & cloud engineer (C++, Python, Linux), 8+ years.
+Backend & cloud engineer (C++, Python, Linux), 8+ years of experience.
 
 I build backend services and low-level tools, run my server fleet as code, write MCP servers for ad and business APIs, and look for vulnerabilities in open-source Python packages.
 
