@@ -10,7 +10,7 @@ I build backend services and low-level tools, run my server fleet as code, write
 
 ### Infrastructure
 
-- [gistrec-cloud/infra](https://github.com/gistrec-cloud/infra) — my server fleet as code. Ansible: SSH hardening, nftables + fail2ban, nginx + Let's Encrypt, WireGuard mesh, MySQL with GTID replication, Netdata. Terraform: Cloudflare and Gcore DNS, AWS Lambda, Hetzner, Timeweb, Confluent Cloud Kafka, Yandex Cloud.
+- [infra](https://github.com/gistrec-cloud/infra) — my server fleet as code. Ansible: SSH hardening, nftables + fail2ban, nginx + Let's Encrypt, WireGuard mesh, MySQL with GTID replication, Netdata. Terraform: Cloudflare and Gcore DNS, AWS Lambda, Hetzner, Timeweb, Confluent Cloud Kafka, Yandex Cloud.
 - [hindsight](https://github.com/gistrec-cloud/hindsight) — self-hosted agent memory on single-node k3s: Postgres with pgvector, ONNX embedding models, nightly backups.
 - API relays on AWS Lambda for servers in regions where the APIs are blocked: [OpenAI](https://github.com/gistrec-cloud/openai-relay), [Anthropic](https://github.com/gistrec-cloud/anthropic-relay), [Telegram](https://github.com/gistrec-cloud/telegram-relay), [GitHub](https://github.com/gistrec-cloud/github-relay).
 - [nginx-scanner-trap](https://github.com/gistrec/nginx-scanner-trap) — turns an nginx box into a honeypot: the first probe of `/.env` or `/.git` gets the scanner banned on all ports via fail2ban + nftables.
