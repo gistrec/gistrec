@@ -1,6 +1,6 @@
 ## Aleksandr Kovalko
 
-Backend & cloud engineer: C++, Python, Linux. 8+ years building backend systems.
+Backend & cloud engineer (C++, Python, Linux), 8+ years.
 
 I build backend services and low-level tools, run my server fleet as code,
 write MCP servers for ad and business APIs, and look for vulnerabilities
@@ -8,13 +8,12 @@ in open-source Python packages.
 
 ### Security research
 
-- [bug-hunt](https://bug-hunt.gistrec.cloud) — my harness of LLM agents for open-source
-  security research: every finding is reproduced in an isolated container, passes
-  a ten-check gate, a blind falsification pass and review by a second model before
-  I file it. 31 advisories published by maintainers and 16 CVEs as of December 2026,
-  including [modelcontextprotocol/python-sdk](https://github.com/advisories/GHSA-vj7q-gjh5-988w),
+- [bug-hunt](https://bug-hunt.gistrec.cloud) — 40 advisories published by maintainers
+  and 16 CVEs, including [modelcontextprotocol/python-sdk](https://github.com/advisories/GHSA-vj7q-gjh5-988w),
   [pdm](https://github.com/advisories/GHSA-fv38-chg5-6pg2) and
   [lxml_html_clean](https://github.com/advisories/GHSA-vfhw-gfwp-vxfj).
+  Found with my harness of LLM agents: each finding is reproduced in an isolated
+  container and reviewed by a second model before I file it.
 
 ### Infrastructure
 
@@ -64,14 +63,14 @@ in open-source Python packages.
   UDP, non-blocking I/O, peer auto-discovery, ncurses TUI.
 - [RakLib-Proxy](https://github.com/gistrec/RakLib-Proxy) — proxying UDP packets
   inside a Linux kernel module.
+- [maxkit](https://github.com/gistrec/maxkit) — maintained fork of the archived aiomax
+  framework for the Max Bot API, published on [PyPI](https://pypi.org/project/maxkit/).
 
 ### Open source contributions
 
 - [xmake-repo on Repology](https://repology.org/repository/xrepo) — wrote the package
   index generator for xmake-repo and the
   [Repology parser](https://github.com/repology/repology-updater/pull/1594) for it.
-- [maxkit](https://github.com/gistrec/maxkit) — maintained fork of the archived aiomax
-  framework for the Max Bot API, published on [PyPI](https://pypi.org/project/maxkit/).
 
 ### Side projects
 
@@ -88,4 +87,5 @@ in open-source Python packages.
 ### Toolbox
 
 C++17, C, Python, TypeScript, Bash, Linux, nginx, nftables and fail2ban, WireGuard,
-Netdata, Ansible, Terraform, Docker, k3s, AWS, MySQL, ClickHouse, Kafka
+Netdata, Ansible, Terraform, Docker, k3s, AWS, MySQL, PostgreSQL and pgvector,
+ClickHouse, Kafka
